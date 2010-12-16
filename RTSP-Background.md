@@ -2,10 +2,11 @@ There are a number of general topics we should list here and link to.
 To get things rolling:
 
 ## RTSP
-Protocol to describe, setup, play, and tear down (RTP) streams
-Usually on port 554
-Client can request in the setup the port range to transfer RTP back to the client
-TCP
+* Protocol to describe, setup, play, and tear down (RTP) streams
+* Usually on port 554
+* Client can request in the setup the port range to transfer RTP back to the client
+** per spec it should be a sequential range starting from an even number e.g. 9010-9011
+* TCP
 
 ## RTP
 The protocol to move the data from RTSP handshake.
