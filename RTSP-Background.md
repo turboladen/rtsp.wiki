@@ -9,10 +9,10 @@ To get things rolling:
 * TCP
 
 ## RTP
-The protocol to move the data from RTSP handshake.
-Usually UDP, but can be TCP
+* The protocol to move the data from RTSP handshake.
+* Usually UDP, but can be TCP
 
 ## RTCP
-Protocol to send stream reports between the server and client and vice versa
-Client sends statistic reports about the reliability of the udp stream
-Client sends reports to keep the stream alive from the server
+* Protocol to send stream reports between the server and client and vice versa
+* Client sends statistic reports about the reliability of the udp stream
+* Client sends reports to keep the stream alive from the server
